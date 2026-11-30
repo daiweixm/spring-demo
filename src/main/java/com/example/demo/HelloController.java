@@ -38,3 +38,16 @@ public class HelloController {
     return "Hello Save! " + map;
   }
 }
+
+/*
+sudo docker run -d \
+  --name mysql8 \
+  --restart=always \
+  -p 3306:3306 \
+  -e MYSQL_ROOT_PASSWORD=P@ssword123! \
+  -e TZ=Asia/Shanghai \
+  -v /data/mysql/data:/var/lib/mysql \
+  -v /data/mysql/conf:/etc/mysql/conf.d \
+  -v /data/mysql/logs:/var/log/mysql \
+  mysql:8.0
+*/
